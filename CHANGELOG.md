@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.1](https://github.com/folke/lazydev.nvim/compare/v1.10.0...v1.10.1) (2025-10-30)
+
+
+### Bug Fixes
+
+* **pkg:** worktree resolving ([743cf96](https://github.com/folke/lazydev.nvim/commit/743cf96bce690b5a3bdc095c0334d775681e1514))
+* **util:** Util.norm should uppercase drive letter on windows ([faf4623](https://github.com/folke/lazydev.nvim/commit/faf46237f0df43a29e12abd143ff1a0bbac27b7e))
+
 ## [1.10.0](https://github.com/folke/lazydev.nvim/compare/v1.9.0...v1.10.0) (2025-10-23)
 
 
